@@ -1,0 +1,24 @@
+.navbar-custom{
+    background-color:#0d6efd;
+}
+.rounded-circle {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+.instructors-section{
+    background-color: #e0f7fa;
+}
+.instructor-img:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    transform: scale(1.1) rotate(5deg);
+}
+.card:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+.contact-section{
+    background-color: #e0f7fa;
+}
